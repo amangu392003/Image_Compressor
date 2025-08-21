@@ -1,0 +1,32 @@
+name: imageCompressor
+version: 0.1.0.0
+github: "olegiscrazy/EpitechPromo2028/B-FUN-400-BAR-4-1-compressor-oleg.semikopenko"
+license: BSD3
+author: "Oleg Semikopenko & Aman Gupta"
+maintainer: "oleg.semikopenko@epitech.eu aman.gupta-ashok-kumar-gupta@epitech.eu"
+copyright: "2025 Oleg Semikopenko & Aman Gupta"
+
+extra-source-files: []
+
+dependencies:
+- base >= 4.7 && <5
+- random
+- parallel
+- optparse-applicative
+- containers
+
+library:
+  source-dirs: src
+  dependencies:
+    - parallel
+
+executables:
+  imageCompressor-exe:
+    main: Main.hs
+    source-dirs: app
+    ghc-options:
+    - -threaded
+    - -rtsopts
+    - -with-rtsopts=-N
+    dependencies:
+    - imageCompressor
